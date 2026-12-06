@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="210" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 210" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Activité 3.2 — Montage série G, S, R et H</title>
+	<desc>Schéma électrique du corrigé CTA, pages 5 à 55.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="210"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-210)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="1" y="1" width="478" height="208" rx="8" ry="8" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 55,160 L 55,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<rect x="38" y="84.5" width="34" height="36.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 55,160 L 55,108.5 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 55,96.5 L 55,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 41,108.5 L 69,108.5 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 47,96.5 L 63,96.5 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="29.2294921875" y="106.5" style="font-family: DejaVu Sans, sans-serif; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,213) scale(1,-1)">+</text>
+			<text x="29.2294921875" y="92.5" style="font-family: DejaVu Sans, sans-serif; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,185) scale(1,-1)">−</text>
+			<text x="80" y="106.5" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,213) scale(1,-1)">G</text>
+			<path d="M 55,160 L 425,160 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 425,160 L 425,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 425,45 L 55,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<rect x="121" y="156" width="43" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 121,160 L 125,160 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 157,160 L 164,160 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="125" cy="160" r="2.2" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="157" cy="160" r="2.2" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 127,160 L 155,173 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="137.759033203125" y="185" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,370) scale(1,-1)">S</text>
+			<rect x="231.0" y="151.0" width="58.0" height="18.0" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="256.534912109375" y="157" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,314) scale(1,-1)">R</text>
+			<circle cx="425" cy="105" r="13" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 416,96 L 434,114 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 416,114 L 434,96 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="446" y="108" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,216) scale(1,-1)">H</text>
+		</g>
+	</g>
+</svg>

@@ -1,14 +1,16 @@
-# CTA — Corrigé des pages 5 à 55
+# CTA — Corrigé illustré des pages 5 à 55
 
 ## Périmètre et mode d’emploi
 
 Ce corrigé suit les **numéros imprimés au bas des pages**, et non les numéros du lecteur PDF. Dans `CTA.pdf`, les pages imprimées 5 à 55 correspondent aux **35 premières pages du fichier**, qui comportent aussi une page de séparation. Les pages du manuel non présentes dans le fichier ne sont pas reconstituées. Les leçons 9 à 12, après la page 55, sont hors du périmètre demandé.
 
-Les réponses sont classées dans l’ordre du document : applications, activités de synthèse et bilans. Les schémas donnés sont des équivalents électriques des montages photographiés. Les données absentes et les contradictions de l’énoncé sont indiquées explicitement.
+Les réponses sont classées dans l’ordre du document : applications, activités de synthèse et bilans. Les schémas sont **dessinés directement dans chaque exercice** : symboles électriques, connexions, nœuds, appareils de mesure et valeurs connues. Ce sont des équivalents électriques des montages photographiés, et non de simples consignes de tracé. Les données absentes et les contradictions de l’énoncé sont indiquées explicitement.
+
+**Lecture des schémas :** traits rouges = phase ; bleus = neutre ; flèches vertes = tensions ; flèches et anneaux ocre = courants et pinces. Un point plein indique une jonction. Les anneaux des pinces entourent un fil continu et ne sont pas des ampèremètres à insérer. Les liaisons PE, lorsqu’elles ne sont pas dessinées, doivent rester raccordées aux masses des appareils de classe I.
 
 **Conventions :** U en volts (V), I en ampères (A), R en ohms (Ω), P en watts (W). AC : alternatif ; DC : continu. « Série » signifie même courant sans dérivation entre les éléments ; « parallèle » ou « dérivation » signifie mêmes deux nœuds de raccordement.
 
-**Sécurité :** les raccordements au secteur présentés ici sont des réponses théoriques. Toute intervention réelle nécessite un encadrement et des appareils adaptés. Préparer les câblages hors tension. Ne jamais utiliser l’ohmmètre sur un circuit sous tension ; isoler le composant à mesurer. Une pince de courant entoure un seul conducteur, jamais phase et neutre ensemble pour mesurer le courant absorbé. Sur le secteur, l’oscilloscope exige des entrées isolées ou une sonde différentielle adaptée : ne pas utiliser directement la masse d’un oscilloscope de table ordinaire.
+**Sécurité :** raccordements théoriques, à préparer hors tension. Ohmmètre uniquement sur un élément isolé et hors tension. Sur secteur : matériel adapté et encadrement indispensable. Les précautions détaillées figurent en fin de corrigé.
 
 Les cases « Je maîtrise… Oui/Non » sont des **autoévaluations personnelles**, à remplir par l’élève et non par le corrigé.
 
@@ -39,6 +41,8 @@ Compléter de gauche à droite :
 
 Dans les trois cases blanches : **Centrales électriques**, **Réseau de transport et de distribution**, **Utilisation**. Sur les deux flèches intermédiaires : **Énergie électrique**, puis **Énergie électrique distribuée**.
 
+![Chaîne de production, transport et utilisation](schemas/p05-energie.svg)
+
 ## Page 5 — Application 3 : électricité électrostatique
 
 - **a. Règle et papiers :** après frottement, la règle est électrisée. Elle attire les petits morceaux de papier, initialement neutres, par polarisation. Certains papiers peuvent ensuite retomber ou être repoussés après transfert de charge.
@@ -53,6 +57,8 @@ Dans les trois cases blanches : **Centrales électriques**, **Réseau de transpo
 | 2 | Fermé : interrupteur S fermé | Courant dans toute la boucle : générateur → interrupteur → lampe → générateur. |
 
 Le sens conventionnel du courant dans le circuit extérieur va de la borne **+** vers la borne **−** du générateur. La circulation du courant permet le transfert d’énergie au récepteur.
+
+![Deux états du circuit minimal](schemas/p06-ouvert-ferme.svg)
 
 ## Pages 6–7 — Application 5 : reconnaître les fonctions
 
@@ -117,10 +123,6 @@ Pour les couleurs : **générateur en rouge**, **récepteur en vert**, **command
 
 **H1 et H2 sont en dérivation.** L’interrupteur S est commun aux deux branches et commande les deux récepteurs.
 
-```text
-G(+) ── S ──┬── H1 ──┬── G(−)
-            └── H2 ──┘
-```
 
 Il faut bien relier une borne de H1 et une borne de H2 à la sortie de S ; relier leurs deux autres bornes à G(−).
 
@@ -128,11 +130,12 @@ Il faut bien relier une borne de H1 et une borne de H2 à la sortie de S ; relie
 
 Relier les appareils **en série**, dans cet ordre :
 
-```text
-G(+) ── S ── R ── H ── G(−)
-```
 
 Repères : G = générateur ; S = interrupteur ; R = résistance ; H = lampe. Le schéma fourni montre S ouvert.
+
+![Activité 3.1 — H1 et H2 en dérivation, commande commune](schemas/p11-deux-lampes.svg)
+
+![Activité 3.2 — Montage série G, S, R et H](schemas/p11-serie-grh.svg)
 
 ## Page 11 — Synthèse, activité 4 : série ou dérivation
 
@@ -146,6 +149,8 @@ Repères : G = générateur ; S = interrupteur ; R = résistance ; H = lampe. Le
 | R5 et R1 | En série dans la branche principale : même courant, malgré la présence de G entre eux. |
 
 Structure complète : **G — R1 — R2 — (R3 en parallèle avec R4) — R5 — retour à G**.
+
+![Activité 4 — R3 et R4 en parallèle dans une branche série](schemas/p11-groupement-mixte.svg)
 
 ## Page 11 — Bilan complété
 
@@ -175,6 +180,8 @@ Les caractéristiques du smartphone décrivent ici sa batterie, pas l’entrée 
 3. Pour chaque appareil : cordon rouge dans **V/Ω**, cordon noir dans **COM**, réglage **V AC**. Ne pas brancher les cordons dans les entrées de courant.
 4. Le convecteur doit lui-même être alimenté entre phase et neutre. En régime nominal, les deux voltmètres indiquent environ **230 V efficaces**. L’affichage décoratif « 1324 » des images n’est pas une donnée de calcul.
 
+![V1 sur le réseau ; V2 aux bornes du convecteur](schemas/p13-deux-voltmetres.svg)
+
 ## Page 14 — Application 3 : oscilloscope
 
 - Relier le four au réseau : phase sur son conducteur de phase, neutre sur son conducteur de neutre et PE vert/jaune sur sa borne de protection si l’appareil est de classe I.
@@ -182,6 +189,8 @@ Les caractéristiques du smartphone décrivent ici sa batterie, pas l’entrée 
 - **Voie 4 :** mesure différentielle entre phase et neutre aux bornes d’alimentation du four.
 - Les voies sont donc branchées **en parallèle** sur les tensions étudiées, pas en série.
 - Employer les entrées isolées ou sondes différentielles prévues pour le secteur et respecter leurs limites de tension. Le conducteur PE n’est pas le retour normal du courant d’alimentation.
+
+![Mesure différentielle des tensions — voies 1 et 4](schemas/p14-oscilloscope.svg)
 
 ## Page 17 — Synthèse, activité 1
 
@@ -211,6 +220,8 @@ Les flèches de tension du document sont les suivantes :
 
 Avec ces orientations : **UG = US + UL**. Une flèche de tension ne représente pas le sens du courant.
 
+![Orientations de référence des trois tensions](schemas/p17-fleches-tension.svg)
+
 ## Page 18 — Synthèse, activité 3
 
 ### 1. Raccordement sur le montage
@@ -223,7 +234,9 @@ Avec ces orientations : **UG = US + UL**. Une flèche de tension ne représente 
 
 ### 2. Placement sur le schéma
 
-Tracer les symboles de voltmètres dans des branches reliées aux deux bornes de G, L et S, respectivement. Le schéma de mesure de l’annexe représente ce montage.
+Les symboles des trois voltmètres sont placés dans des branches reliées aux deux bornes de G, L et S, respectivement. Le schéma complet ci-dessous représente les trois voltmètres raccordés.
+
+![V1, V2 et V3 raccordés aux bornes de G, L et S](schemas/p18-trois-voltmetres.svg)
 
 ## Page 18 — Bilan complété
 
@@ -255,9 +268,13 @@ Tracer les symboles de voltmètres dans des branches reliées aux deux bornes de
 3. Réglage : **A AC**.
 4. Valeur affichée : **I = 12,9 A**.
 
+![Pince AC sur un seul conducteur du four](schemas/p19-pince-four.svg)
+
 ## Page 20 — Application 3 : sonde de courant et oscilloscope
 
 Alimenter le four entre phase et neutre. Placer la sonde autour de **la phase seule**, avec sa flèche orientée du réseau vers le four. Relier la sortie de la sonde à la **voie 1** de l’oscilloscope. Choisir la sensibilité de la sonde et renseigner son coefficient de conversion dans l’oscilloscope. La sonde ne se branche pas en parallèle aux bornes du four.
+
+![Sonde de courant sur la phase et sortie vers CH1](schemas/p20-sonde-courant.svg)
 
 ## Page 23 — Synthèse, activité 1
 
@@ -281,6 +298,8 @@ Alimenter le four entre phase et neutre. Placer la sonde autour de **la phase se
 - Le courant revient à la borne − par le fil inférieur. Quand S est fermé : **IG = IR + IL**.
 - Sur le dessin, S est **ouvert** : les flèches indiquent les sens de référence, mais les courants réels sont alors **nuls**.
 
+![IG, IR et IL — sens conventionnels de référence](schemas/p23-fleches-courant.svg)
+
 ## Page 24 — Synthèse, activité 3
 
 ### 1. Montage réel : R et L en dérivation
@@ -300,6 +319,8 @@ Relier la phase à l’entrée de S, puis la sortie de S aux deux branches R et 
 - **A4 :** sur le conducteur qui traverse S, dans la partie commune.
 
 S fermé : **IA1 = IA4**. Les courants instantanés vérifient **iA1 = iA2 + iA3** ; pour les deux charges résistives de l’exercice, les valeurs efficaces s’additionnent également.
+
+![A1 et A4 sur le tronc commun ; A2 sur R ; A3 sur L](schemas/p24-quatre-pinces.svg)
 
 ## Page 24 — Bilan complété
 
@@ -335,6 +356,8 @@ Données : R = 25 Ω ; U = 230 V.
 - Relier les deux pointes aux **deux bornes de l’élément chauffant**. Pas de polarité à respecter pour une résistance.
 - Si l’on mesure par les bornes générales du four, un thermostat ou un interrupteur ouvert peut empêcher d’atteindre l’élément : la mesure directe de la résistance isolée est préférable.
 
+![Élément de chauffe isolé — mesure à l’ohmmètre](schemas/p25-ohmmetre.svg)
+
 ## Page 26 — Application 3 : méthode voltampèremétrique
 
 - Alimenter le mini-four entre phase et neutre, avec sa protection et son PE si nécessaire.
@@ -343,6 +366,8 @@ Données : R = 25 Ω ; U = 230 V.
 - Relever U et I pendant une même phase de fonctionnement ; calculer **R = U / I**.
 
 Pour un élément chauffant seul, le rapport donne sa résistance en fonctionnement. Si le courant mesuré comprend aussi moteur, ventilateur ou électronique, il ne permet pas d’isoler exactement la résistance de chauffe. L’énoncé ne fournit pas de paire de mesures U et I exploitable pour un résultat numérique supplémentaire.
+
+![Méthode voltampèremétrique — four alimenté, mesure U et I](schemas/p26-voltampere.svg)
 
 ## Page 29 — Synthèse, activité 1 : plancher chauffant
 
@@ -374,6 +399,8 @@ Cette déduction est celle du modèle scolaire. En réalité, la résistance d�
 
 **Limite importante :** pour une vraie lampe à filament, 40 Ω est la résistance au régime nominal, à chaud ; sa résistance à froid est normalement plus faible. Cette comparaison seule ne prouve donc pas que la lampe réelle est conforme, même si elle permet de distinguer une coupure franche.
 
+![Lampe déconnectée et ohmmètre à ses bornes](schemas/p29-lampe-ohm.svg)
+
 ## Page 30 — Synthèse, activité 5 : aérotherme
 
 ### 1. Raccordement
@@ -387,6 +414,8 @@ Lectures : **U = 235 V ; I = 24,5 A**.
 **R = U / I = 235 / 24,5 = 9,592 Ω ≈ 9,59 Ω.**
 
 Le calcul suppose que l’intensité affichée est celle de l’élément chauffant résistif ; un courant total incluant le ventilateur ne donnerait qu’une approximation de cette résistance.
+
+![Mesure en fonctionnement : R = 235 / 24,5 ≈ 9,59 Ω](schemas/p30-aerotherme.svg)
 
 ## Page 30 — Bilan complété
 
@@ -426,6 +455,8 @@ Données inscrites : **R = 20 Ω ; I mesuré = 8,5 A**.
 
 **Incohérence à signaler :** ces valeurs impliquent **U = R × I = 170 V**, et non 230 V. Si l’on impose une alimentation de 230 V et R = 20 Ω, on obtient **I = 11,5 A** et **P = U² / R = 2 645 W**. Le résultat fondé sur R et l’affichage de la pince est **1 445 W** ; on ne peut pas considérer simultanément 230 V, 20 Ω et 8,5 A comme exacts pour la même résistance.
 
+![Données de l’image : 8,5 A ; R = 20 Ω ; P = 1 445 W](schemas/p31-pince-convecteur.svg)
+
 ## Page 32 — Application 3 : pince wattmétrique
 
 - Alimenter le convecteur entre phase et neutre.
@@ -434,6 +465,8 @@ Données inscrites : **R = 20 Ω ; I mesuré = 8,5 A**.
 - Sélectionner la mesure de **puissance active en W**, en alternatif.
 
 La pince mesure à la fois tension et courant pour déterminer la puissance. Ne pas la confondre avec une pince qui ne mesure que les ampères.
+
+![Pince wattmétrique : mâchoire + deux cordons de tension](schemas/p32-wattmetre.svg)
 
 ## Page 35 — Synthèse, activité 1 : projecteur halogène
 
@@ -444,6 +477,8 @@ Données : P = 500 W ; I = 2,5 A.
 
 Ces données correspondent à U = P / I = 200 V pour un récepteur purement résistif ; l’énoncé n’indique pas ici une valeur de 230 V à imposer.
 
+![Courant de référence de la phase vers la lampe, puis vers le neutre](schemas/p35-projecteur.svg)
+
 ## Page 35 — Synthèse, activité 2 : chauffage radiant
 
 1. Mesureur : **pince multifonction wattmétrique** ; un wattmètre adapté conviendrait également.
@@ -452,6 +487,8 @@ Ces données correspondent à U = P / I = 200 V pour un récepteur purement rés
 4. Autres calculs à partir des données arrondies : U × I = 230 × 5,4 = **1 242 W** ; U² / R = 230² / 42,5 = **1 244,7 W**. Les petits écarts proviennent des arrondis de la plaque.
 5. Si le mesureur indique **1 250 W**, cocher **en fonctionnement**, au sens fonctionnement normal : la valeur est proche de la puissance calculée, avec moins de 1 % d’écart.
 
+![Radiant : puissance active mesurée avec un seul appareil](schemas/p35-radiant.svg)
+
 ## Page 36 — Synthèse, activité 3 : chauffe-eau instantané
 
 Données : **U = 230 V ; P = 1,8 kW = 1 800 W ; R = 29,4 Ω** (valeur corrigée dans l’erratum de l’énoncé).
@@ -459,6 +496,8 @@ Données : **U = 230 V ; P = 1,8 kW = 1 800 W ; R = 29,4 Ω** (valeur corrigée 
 **I = P / U = 1 800 / 230 = 7,826 A ≈ 7,83 A.**
 
 Vérification : U / R = 230 / 29,4 = **7,823 A**, cohérent aux arrondis près. La pince doit entourer la phase seule, pas simultanément la phase et le neutre malgré leur proximité sur le dessin.
+
+![Chauffe-eau instantané : pince sur la phase seule](schemas/p36-chauffeeau.svg)
 
 ## Page 36 — Synthèse, activité 4 : chauffe-eau de 300 L
 
@@ -511,6 +550,8 @@ Alimenter le four entre phase et neutre. Placer la pince autour de la phase seul
 
 **Si la puissance est constante : E = P × t.** Avec P en kW et t en h, E est en kWh. Si le thermostat coupe la chauffe, il faut tenir compte des temps réels de chauffe, ou utiliser un appareil qui intègre la puissance dans le temps. Aucune durée de fonctionnement exploitable n’est donnée pour un calcul numérique dans cette question.
 
+![Four : mesure de P ; relever séparément la durée au chronomètre](schemas/p38-puissance-temps.svg)
+
 ## Page 38 — Application 4 : compteur d’énergie
 
 - Relier **phase et neutre du réseau aux bornes d’entrée E** correspondantes du compteur.
@@ -518,6 +559,8 @@ Alimenter le four entre phase et neutre. Placer la pince autour de la phase seul
 - Maintenir la liaison PE directement entre la terre et la masse du four si nécessaire ; elle n’est pas utilisée comme retour d’alimentation.
 - Suivre le repérage phase/neutre du compteur réel : la seule illustration E/S ne justifie pas d’inventer des numéros de bornes.
 - Relever l’index initial et l’index final : **E consommée = index final − index initial**.
+
+![Compteur d’énergie entre réseau et mini-four](schemas/p38-compteur.svg)
 
 ## Page 38 — Application 5 : rendement du moteur
 
@@ -649,9 +692,15 @@ Convertir R2 = 1,5 kΩ = 1 500 Ω.
 
 Cocher **Non** : les résistors sont en dérivation, pas en série. Le calcul n’est pas demandé par la condition « si oui ». Pour vérification avec la loi de la leçon suivante : **Req = 1 / (1/250 + 1/1 500 + 1/500) = 150 Ω**.
 
+![Application 1a — Groupement série : Req = 2 250 Ω](schemas/p43-serie-a.svg)
+
+![Application 1b — Groupement parallèle, donc pas en série](schemas/p43-parallele-b.svg)
+
 ## Page 43 — Application 2 : quatre résistors identiques
 
 **Req = n × R = 4 × 300 = 1 200 Ω = 1,2 kΩ.**
+
+![Quatre résistances de 300 Ω en série : Req = 1 200 Ω](schemas/p43-quatre-serie.svg)
 
 ## Page 43 — Application 3 : test de la guirlande
 
@@ -659,6 +708,8 @@ Cocher **Non** : les résistors sont en dérivation, pas en série. Le calcul n�
 2. Valeur affichée : **Req = 20 Ω**.
 3. Cocher **Non** : dans le modèle de l’exercice, aucune ampoule n’est coupée, car le circuit présente une résistance finie de quelques dizaines d’ohms.
 4. Avec une ampoule grillée en circuit ouvert, l’ohmmètre afficherait une valeur **hors calibre / OL / ∞**, selon l’appareil. Le résultat suppose une guirlande série sans dispositif de shunt contournant une lampe coupée.
+
+![Guirlande débranchée : mesure de continuité à l’ohmmètre](schemas/p43-test-guirlande.svg)
 
 ## Page 44 — Application 4 : méthode voltampèremétrique
 
@@ -669,6 +720,8 @@ Cocher **Non** : les résistors sont en dérivation, pas en série. Le calcul n�
 
 Cette valeur en fonctionnement n’a pas à être égale à la mesure à froid de l’application précédente : le montage illustré est différent et les filaments chauffés ont une résistance différente.
 
+![Guirlande en fonctionnement : Req = 230 / 0,5 = 460 Ω](schemas/p44-guirlande.svg)
+
 ## Page 44 — Application 5 : loi des mailles
 
 Données : UG = 50 V ; UR1 = 15 V ; UR3 = 20 V ; I = 0,1 A.
@@ -676,6 +729,8 @@ Données : UG = 50 V ; UR1 = 15 V ; UR3 = 20 V ; I = 0,1 A.
 1. **UG − UR1 − UR2 − UR3 = 0**, soit **UG = UR1 + UR2 + UR3**.
 2. **UR2 = UG − UR1 − UR3 = 50 − 15 − 20 = 15 V.**
 3. **R2 = UR2 / I = 15 / 0,1 = 150 Ω.**
+
+![Loi des mailles : 50 = 15 + 15 + 20 V](schemas/p44-maille50.svg)
 
 ## Page 47 — Synthèse, activité 1
 
@@ -690,6 +745,10 @@ Données : UG = 50 V ; UR1 = 15 V ; UR3 = 20 V ; I = 0,1 A.
 - a. Tracer **G — R1 — R2 — R3 — retour G** ; inscrire 22 Ω sur chaque résistor.
 - b. **Req = 3 × 22 = 66 Ω.** Aucune tension n’est donnée : ne pas inventer de courant.
 
+![Deux résistances en série sous 50 V : I ≈ 35,2 mA](schemas/p47-serie458962.svg)
+
+![Trois résistances en série : Req = 66 Ω](schemas/p47-serie22.svg)
+
 ## Page 47 — Synthèse, activité 2
 
 Données : Req = 125 kΩ ; R1 = 56 000 Ω = 56 kΩ ; groupement série.
@@ -697,11 +756,15 @@ Données : Req = 125 kΩ ; R1 = 56 000 Ω = 56 kΩ ; groupement série.
 1. Schéma : **R1 — R2**, équivalent à Req = 125 kΩ.
 2. **R2 = Req − R1 = 125 − 56 = 69 kΩ = 69 000 Ω.**
 
+![Req = R1 + R2 : R2 = 125 − 56 = 69 kΩ](schemas/p47-serie-inconnue.svg)
+
 ## Page 47 — Synthèse, activité 3 : vérifier une maille
 
 1. Tracer une seule boucle : générateur continu de **600 V**, puis **R1, R2, R3 en série**.
 2. Placer **UR1 = 140 V**, **UR2 = 80 V**, **UR3 = 380 V**, flèches opposées au sens du courant dans les résistances, et UG vers le + du générateur.
 3. **UG = UR1 + UR2 + UR3 = 140 + 80 + 380 = 600 V**. Cocher **Oui**, la loi des mailles est vérifiée. Sous forme algébrique : **600 − 140 − 80 − 380 = 0 V**.
+
+![Somme des chutes de tension égale à 600 V](schemas/p47-maille600.svg)
 
 ## Page 48 — Synthèse, activité 4
 
@@ -713,6 +776,8 @@ Données : R1 = 2 kΩ = 2 000 Ω ; R2 = 590 Ω ; I = 0,87 A.
 
 Ces valeurs élevées sont bien les résultats des données imprimées ; il ne faut pas transformer 0,87 A en 0,87 mA pour obtenir une tension plus familière.
 
+![UR1 = 1 740 V ; UR2 = 513,3 V ; UG = 2 253,3 V](schemas/p48-serie2590.svg)
+
 ## Page 48 — Synthèse, activité 5 : DEL sous 4,5 V
 
 Données : UG = 4,5 V ; UDEL = 1,4 V ; I = 20 mA = 0,020 A.
@@ -722,6 +787,8 @@ Données : UG = 4,5 V ; UDEL = 1,4 V ; I = 20 mA = 0,020 A.
 3. **R1 = UR1 / I = 3,1 / 0,020 = 155 Ω.**
 
 C’est la valeur théorique. Pour un choix réel dans une série courante E12/E24, **180 Ω** limiterait le courant à environ 17,2 mA et resterait sous 20 mA ; **150 Ω** donnerait environ 20,7 mA avec ces tensions idéalisées. La résistance théorique dissipe P = 3,1 × 0,020 = **0,062 W** ; une résistance de 0,25 W offre une marge dans ces conditions.
+
+![DEL passante et résistance de limitation : R1 = 155 Ω](schemas/p48-del.svg)
 
 ## Page 48 — Bilan
 
@@ -747,9 +814,15 @@ Cocher **Oui** : mêmes deux nœuds de raccordement, donc résistors en dérivat
 
 **Req = 150 Ω.** Le résultat est inférieur à la plus petite résistance, 250 Ω, comme attendu.
 
+![Application 1a — Groupement série : Req = 2 250 Ω](schemas/p43-serie-a.svg)
+
+![Application 1b — Trois branches en dérivation : Req = 150 Ω](schemas/p49-parallele.svg)
+
 ## Page 49 — Application 2 : quatre résistances identiques
 
 **Req = R / n = 300 / 4 = 75 Ω.**
+
+![Quatre résistances identiques : Req = 300 / 4 = 75 Ω](schemas/p49-quatre-parallele.svg)
 
 ## Page 49 — Application 3 : deux résistances en parallèle
 
@@ -757,12 +830,16 @@ R1 = 250 Ω ; R2 = 1,5 kΩ = 1 500 Ω.
 
 **Req = (R1 × R2) / (R1 + R2) = (250 × 1 500) / (250 + 1 500) = 214,286 Ω ≈ 214,3 Ω.**
 
+![Deux résistances en parallèle : Req ≈ 214,3 Ω](schemas/p49-deux-parallele.svg)
+
 ## Page 50 — Application 4 : mesure à l’ohmmètre
 
 1. **Hors tension et alimentation isolée du groupement**, réunir une borne de chacun des trois convecteurs au nœud A, puis leurs trois autres bornes au nœud B. Brancher l’ohmmètre entre A et B. Ne pas raccorder ce montage au secteur pendant la mesure. Les thermostats et commandes doivent permettre d’atteindre les éléments chauffants ; idéalement mesurer les éléments isolés.
 2. Valeur affichée : **Req = 20 Ω**.
 
 Il s’agit d’un exercice distinct de l’application 5 : les deux valeurs ne doivent pas être artificiellement rendues égales.
+
+![Trois convecteurs parallèles, déconnectés de l’alimentation](schemas/p50-ohm-trois.svg)
 
 ## Pages 50–51 — Application 5 : méthode voltampèremétrique
 
@@ -775,6 +852,8 @@ Il s’agit d’un exercice distinct de l’application 5 : les deux valeurs ne 
 
 Vérification : chaque convecteur absorbe **19,5 / 3 = 6,5 A** ; 230 / 6,5 = 35,38 Ω.
 
+![La pince mesure le courant total avant la séparation des branches](schemas/p50-va-trois.svg)
+
 ## Page 51 — Application 6 : loi des nœuds
 
 Données : UG = 100 V ; IT = 2 A ; IR1 = 0,8 A.
@@ -785,6 +864,8 @@ Données : UG = 100 V ; IT = 2 A ; IR1 = 0,8 A.
 4. **IR2 = IT − IR1 = 2 − 0,8 = 1,2 A.**
 
 La résistance R à gauche est en série avec le parallèle R1/R2 ; on ne peut donc pas supposer que R1 et R2 ont chacun 100 V à leurs bornes.
+
+![Deux nœuds : le courant total se partage puis se réunit](schemas/p51-noeuds.svg)
 
 ## Page 51 — Application 7 : groupement mixte, schéma absent
 
@@ -804,10 +885,14 @@ Données : R1 = 458 Ω ; R2 = 962 Ω ; UG = 50 V.
 
 Vérification par les branches : **I1 = 50/458 ≈ 109,2 mA ; I2 = 50/962 ≈ 52,0 mA** ; leur somme est environ 161,1 mA avant arrondis.
 
+![Deux branches de 50 V : IG ≈ 161,1 mA](schemas/p54-parallele458962.svg)
+
 ## Page 54 — Synthèse, activité 2
 
 1. Tracer trois branches en parallèle, chacune avec **R = 22 Ω**, aux bornes du générateur.
 2. **Req = R / 3 = 22 / 3 = 7,333 Ω ≈ 7,33 Ω.**
+
+![Trois résistances de 22 Ω : Req ≈ 7,33 Ω](schemas/p54-parallele22.svg)
 
 ## Page 54 — Synthèse, activité 3
 
@@ -820,12 +905,16 @@ Données : Req = 12,5 kΩ ; R1 = 56 000 Ω = 56 kΩ.
 
 Le dénominateur est une **différence**, pas une somme, lorsqu’on recherche une résistance de branche à partir de Req.
 
+![Req = 12,5 kΩ ; R1 = 56 kΩ ; R2 ≈ 16,1 kΩ](schemas/p54-parallele-inconnue.svg)
+
 ## Pages 54–55 — Synthèse, activité 4
 
 1. Tracer un générateur continu de **6 V** et **R1, R2, R3 en dérivation** ; chaque branche reçoit 6 V.
 2. Placer les courants **IR1 = 1,4 mA**, **IR2 = 0,8 mA**, **IR3 = 3,8 mA**, du haut vers le bas dans les branches sur le dessin.
 3. **IG = IR1 + IR2 + IR3 = 1,4 + 0,8 + 3,8 = 6,0 mA = 0,006 A.**
 4. **Req = UG / IG = 6 / 0,006 = 1 000 Ω = 1 kΩ.**
+
+![Sous 6 V : IG = 1,4 + 0,8 + 3,8 = 6 mA](schemas/p54-parallele6.svg)
 
 ## Page 55 — Synthèse, activité 5
 
@@ -855,6 +944,8 @@ Vérification : UG / IG donne la même valeur en conservant les courants non arr
 
 Le terme « puissance fournie par le résistor » de l’énoncé est impropre : R2 **absorbe** une puissance électrique et la **dissipe sous forme de chaleur**.
 
+![Sous 8,5 V : Req ≈ 307 Ω ; IG ≈ 27,69 mA](schemas/p55-parallele85.svg)
+
 ## Page 55 — Bilan
 
 - **1/Req = 1/R1 + 1/R2 + … + 1/Rn.**
@@ -864,98 +955,19 @@ Le terme « puissance fournie par le résistor » de l’énoncé est impropre :
 - Loi d’Ohm du groupement : **UT = Req × IT**.
 - Loi des nœuds : **somme des courants entrants = somme des courants sortants**, ou somme algébrique des courants au nœud égale à zéro.
 
-# Annexe — Schémas de raccordement à reproduire
+# Guide de lecture et vérifications
 
-Les schémas ci-dessous complètent les consignes textuelles. Les figures vectorielles correspondantes figurent dans la version PDF du corrigé.
+## Ce qui est effectivement dessiné
 
-## A — Deux lampes commandées en parallèle (page 11)
+Cette version contient des schémas intégrés aux questions concernées : circuits ouverts et fermés, associations série et parallèle, groupements mixtes présents dans le sujet, DEL avec sa résistance, tensions et courants fléchés, voltmètres, pinces ampèremétriques, ohmmètres, oscilloscope et compteur d’énergie. Les dessins restent nets à l’impression et sont aussi fournis individuellement au format SVG dans le dossier `schemas`.
 
-```text
-                 S
-  G(+) ─────────o/ o─────┬────(H1)────┐
-                        └────(H2)────┤
-  G(−) ──────────────────────────────┘
-```
+## Énoncés incomplets : ne pas inventer les informations
 
-## B — Circuit série G, S, R, H (page 11)
+- **Page 19 :** la capacité de 1 450 mAh du smartphone ne donne pas son courant de fonctionnement.
+- **Page 31, application 1 :** la plaque signalétique du convecteur demandée par l’énoncé manque dans les pages fournies.
+- **Page 31, application 2 :** 20 Ω et 8,5 A impliquent 170 V. Les calculs selon les deux hypothèses sont explicités.
+- **Page 51, application 7 :** le schéma du groupement mixte n’est pas fourni. Il n’est donc pas possible de dessiner ce montage ni de calculer sa résistance équivalente sans inventer ses connexions.
 
-```text
-                 S           R           H
-  G(+) ─────────o/ o───────[     ]───────(X)────┐
-  G(−) ───────────────────────────────────────┘
-```
+## Précautions de mesure
 
-## C — Trois voltmètres (page 18)
-
-```text
-                   ┌──────(V3)──────┐
-  A = G(+) ────────┴─────o/ o───────┴───── B
-        │                  S                │
-       (V1)                               (L)
-        │                                   │
-  C = G(−) ──────────────────────────────── C
-```
-
-Ajouter **V2 entre B et C**, en parallèle sur L. V1 entre A et C ; V3 entre A et B. Polarités : rouge de V1 et V3 sur A ; rouge de V2 sur B. Les trois cordons noirs vont respectivement sur C, C et B. Le générateur G est lui-même entre A et C ; il n’est pas remplacé par V1.
-
-## D — Courants des branches (page 24)
-
-```text
-  Phase ── [A1] ── S ── [A4] ──┬── [A2] ── R ──┐
-                                └── [A3] ── L ──┤
-  Neutre ──────────────────────────────────────┘
-```
-
-Les repères [A1] à [A4] désignent des **pinces autour des fils**, pas des coupures des conducteurs ni des composants à insérer électriquement.
-
-## E — Ohmmètre hors tension (pages 25, 29, 43, 50)
-
-```text
-  A ───────────[ résistance ou groupement isolé ]──── B
-  │                                                  │
-  └──────────────────────( Ω )───────────────────────┘
-```
-
-Aucune liaison au réseau ni à un générateur pendant cette mesure. Pour le groupement parallèle, les résistances restent reliées entre elles, mais le groupement entier est déconnecté de son alimentation.
-
-## F — Mesure U et I, puis R = U/I
-
-```text
-  Phase ── [pince I] ─────── A ───[ R ]─── B ── Neutre
-                            │             │
-                            └────( V )────┘
-```
-
-Voltmètre en dérivation et pince sur un seul fil d’alimentation. Pour plusieurs résistances parallèles, remplacer R par le groupement et placer la pince sur le conducteur principal.
-
-## G — Pince wattmétrique
-
-```text
-  Phase ── [pince W] ─────── A ─[ récepteur ]─ B ─ Neutre
-                            │                 │
-                         rouge              noir
-                            └── entrée V ─────┘
-                         de la même pince W
-```
-
-La mâchoire mesure le courant du conducteur de phase ; les cordons rouge et noir mesurent la tension entre phase et neutre.
-
-## H — Compteur d’énergie (page 38)
-
-```text
-  Réseau phase  ── E phase  [ compteur ]  S phase  ── Four phase
-  Réseau neutre ── E neutre [ compteur ]  S neutre ── Four neutre
-  Terre PE      ─────────────────────────────────── Four PE
-```
-
-Le dessin est fonctionnel ; le bornier exact dépend du compteur.
-
-## I — Groupements série et parallèle
-
-```text
-  Série :       A ──[R1]──[R2]──[R3]── B
-
-  Parallèle :   A ──┬──[R1]──┬── B
-                    ├──[R2]──┤
-                    └──[R3]──┘
-```
+**Sécurité :** les raccordements au secteur présentés ici sont des réponses théoriques. Toute intervention réelle nécessite un encadrement et des appareils adaptés. Préparer les câblages hors tension. Ne jamais utiliser l’ohmmètre sur un circuit sous tension ; isoler le composant à mesurer. Une pince de courant entoure un seul conducteur, jamais phase et neutre ensemble pour mesurer le courant absorbé. Sur le secteur, l’oscilloscope exige des entrées isolées ou une sonde différentielle adaptée : ne pas utiliser directement la masse d’un oscilloscope de table ordinaire.

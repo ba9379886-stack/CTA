@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="220" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Courant de référence de la phase vers la lampe, puis vers le neutre</title>
+	<desc>Schéma électrique du corrigé CTA, pages 5 à 55.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="220"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-220)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="1" y="1" width="478" height="218" rx="8" ry="8" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 55,160 L 55,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<rect x="38" y="84.5" width="34" height="36.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 55,160 L 55,118.5 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 55,86.5 L 55,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="55" cy="102.5" r="16" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="45 102.5, 45.66667 103.5396, 46.33333 104.5337, 47 105.4389, 47.66667 106.2157, 48.33333 106.8301, 49 107.2553, 49.66667 107.4726, 50.33333 107.4726, 51 107.2553, 51.66667 106.8301, 52.33333 106.2157, 53 105.4389, 53.66667 104.5337, 54.33333 103.5396, 55 102.5, 55.66667 101.4604, 56.33333 100.4663, 57 99.56107, 57.66667 98.78428, 58.33333 98.16987, 59 97.74472, 59.66667 97.52739, 60.33333 97.52739, 61 97.74472, 61.66667 98.16987, 62.33333 98.78428, 63 99.56107, 63.66667 100.4663, 64.33333 101.4604, 65 102.5" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.1; fill: None; fill-rule: evenodd;"/>
+			<text x="80" y="106.5" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,213) scale(1,-1)">G</text>
+			<text x="16.927978515624993" y="22" style="font-family: DejaVu Sans, sans-serif; font-size: 9px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,44) scale(1,-1)">U = P / I = 200 V</text>
+			<path d="M 55,160 L 410,160 Z" style="stroke: rgb(74%,25%,29%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 410,160 L 410,103 Z" style="stroke: rgb(74%,25%,29%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 410,103 L 410,45 Z" style="stroke: rgb(14%,43%,64%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 410,45 L 55,45 Z" style="stroke: rgb(14%,43%,64%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="410" cy="103" r="13" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 401,94 L 419,112 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 401,112 L 419,94 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="431" y="106" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,212) scale(1,-1)">L</text>
+			<path d="M 170,181 L 260,181 Z" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="260 181, 254 178.2, 254 183.8" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,45%,4%); fill-rule: evenodd;"/>
+			<text x="197.556640625" y="189.0" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(70%,45%,4%); stroke:none;" transform="translate(0,378) scale(1,-1)">I = 2,5 A</text>
+			<text x="210.9716796875" y="76" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,152) scale(1,-1)">P = 500 W</text>
+			<text x="183.383056640625" y="56" style="font-family: DejaVu Sans, sans-serif; font-size: 9px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,112) scale(1,-1)">R à chaud = P / I² = 80 Ω</text>
+		</g>
+	</g>
+</svg>

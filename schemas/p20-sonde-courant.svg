@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Sonde de courant sur la phase et sortie vers CH1</title>
+	<desc>Schéma électrique du corrigé CTA, pages 5 à 55.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="1" y="1" width="478" height="268" rx="8" ry="8" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 45,210 L 45,65 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<rect x="28" y="119.5" width="34" height="36.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 45,210 L 45,153.5 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 45,121.5 L 45,65 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="45" cy="137.5" r="16" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="35 137.5, 35.66667 138.5396, 36.33333 139.5337, 37 140.4389, 37.66667 141.2157, 38.33333 141.8301, 39 142.2553, 39.66667 142.4726, 40.33333 142.4726, 41 142.2553, 41.66667 141.8301, 42.33333 141.2157, 43 140.4389, 43.66667 139.5337, 44.33333 138.5396, 45 137.5, 45.66667 136.4604, 46.33333 135.4663, 47 134.5611, 47.66667 133.7843, 48.33333 133.1699, 49 132.7447, 49.66667 132.5274, 50.33333 132.5274, 51 132.7447, 51.66667 133.1699, 52.33333 133.7843, 53 134.5611, 53.66667 135.4663, 54.33333 136.4604, 55 137.5" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.1; fill: None; fill-rule: evenodd;"/>
+			<text x="70" y="141.5" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,283) scale(1,-1)">G</text>
+			<text x="20.731201171874996" y="22" style="font-family: DejaVu Sans, sans-serif; font-size: 9px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,44) scale(1,-1)">Réseau AC</text>
+			<path d="M 45,210 L 260,210 Z" style="stroke: rgb(74%,25%,29%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 260,210 L 260,65 Z" style="stroke: rgb(74%,25%,29%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 260,65 L 45,65 Z" style="stroke: rgb(74%,25%,29%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 260,65 L 45,65 Z" style="stroke: rgb(14%,43%,64%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<rect x="251.5" y="115.0" width="17.0" height="46.0" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="277" y="143" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,286) scale(1,-1)">Four</text>
+			<rect x="342" y="90" width="112" height="88" rx="5" ry="5" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<rect x="356" y="119" width="84" height="47" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="359 142, 360 144.2305, 361 146.4039, 362 148.4649, 363 150.3607, 364 152.043, 365 153.4687, 366 154.6014, 367 155.4122, 368 155.8804, 369 155.994, 370 155.7502, 371 155.155, 372 154.2239, 373 152.9804, 374 151.4565, 375 149.691, 376 147.729, 377 145.6207, 378 143.4199, 379 141.1828, 380 138.9665, 381 136.8278, 382 134.8212, 383 132.998, 384 131.4048, 385 130.0822, 386 129.064, 387 128.3763, 388 128.0367, 389 128.0537, 390 128.427, 391 129.147, 392 130.1954, 393 131.5453, 394 133.1623, 395 135.005, 396 137.0265, 397 139.1749, 398 141.3956, 399 143.6317, 400 145.8261, 401 147.9228, 402 149.8681, 403 151.6125, 404 153.1114, 405 154.3263, 406 155.2264, 407 155.7886, 408 155.9986, 409 155.851, 410 155.3496, 411 154.5071, 412 153.3451, 413 151.8934, 414 150.1888, 415 148.2751, 416 146.2011, 417 144.0198, 418 141.7869, 419 139.5594, 420 137.3943, 421 135.3468, 422 133.4693, 423 131.8097, 424 130.4104, 425 129.3072, 426 128.5282, 427 128.0934, 428 128.0138, 429 128.2915, 430 128.9194, 431 129.8814, 432 131.153, 433 132.7017, 434 134.488, 435 136.4661, 436 138.5856, 437 140.7923, 438 143.0299, 439 145.2411" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<text x="362.697509765625" y="102" style="font-family: DejaVu Sans, sans-serif; font-size: 7px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,204) scale(1,-1)">CH1</text>
+			<text x="427.0" y="102" style="font-family: DejaVu Sans, sans-serif; font-size: 7px;fill: rgb(70%,45%,4%); stroke:none;" transform="translate(0,204) scale(1,-1)"></text>
+			<text x="359.867431640625" y="77" style="font-family: DejaVu Sans, sans-serif; font-size: 7px;fill: rgb(35%,42%,46%); stroke:none;" transform="translate(0,154) scale(1,-1)">OSCILLOSCOPE ISOLÉ</text>
+			<circle cx="160" cy="210" r="10" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 2; fill: none; fill-rule: evenodd;"/>
+			<text x="143.06640625" y="230" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 8px;fill: rgb(70%,45%,4%); stroke:none;" transform="translate(0,460) scale(1,-1)">Sonde I</text>
+			<path d="M 170,210 L 315,210 Z" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 315,210 L 315,185 Z" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 315,185 L 370,185 Z" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 370,185 L 370,178 Z" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 185,229 L 220,229 Z" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="220 229, 214 226.2, 214 231.8" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,45%,4%); fill-rule: evenodd;"/>
+			<text x="182.63134765625" y="239.0" style="font-family: DejaVu Sans, sans-serif; font-size: 7px;fill: rgb(70%,45%,4%); stroke:none;" transform="translate(0,478) scale(1,-1)">vers le four</text>
+			<text x="112.10156249999999" y="252" style="font-family: DejaVu Sans, sans-serif; font-size: 8.5px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,504) scale(1,-1)">Sonde de courant → voie 1 ; pince autour de la phase seule.</text>
+			<text x="114.5013427734375" y="17" style="font-family: DejaVu Sans, sans-serif; font-size: 7.5px;fill: rgb(35%,42%,46%); stroke:none;" transform="translate(0,34) scale(1,-1)">Tension secteur : entrées isolées / sondes différentielles adaptées.</text>
+		</g>
+	</g>
+</svg>

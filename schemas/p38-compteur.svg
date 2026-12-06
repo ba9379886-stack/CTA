@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="210" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 210" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Compteur d’énergie entre réseau et mini-four</title>
+	<desc>Schéma électrique du corrigé CTA, pages 5 à 55.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="210"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-210)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="1" y="1" width="478" height="208" rx="8" ry="8" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="175" y="75" width="130" height="85" rx="7" ry="0" style="stroke: rgb(0%,49%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="208.70361328125" y="126" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,252) scale(1,-1)">COMPTEUR</text>
+			<text x="202.203125" y="106" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,212) scale(1,-1)">index final − initial</text>
+			<path d="M 35,150 L 175,150 Z" style="stroke: rgb(74%,25%,29%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 305,150 L 445,150 Z" style="stroke: rgb(74%,25%,29%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="35" y="160" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(74%,25%,29%); stroke:none;" transform="translate(0,320) scale(1,-1)">Phase</text>
+			<text x="182.47265625" y="139" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,278) scale(1,-1)">E</text>
+			<text x="292.4609375" y="139" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,278) scale(1,-1)">S</text>
+			<path d="M 35,85 L 175,85 Z" style="stroke: rgb(14%,43%,64%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 305,85 L 445,85 Z" style="stroke: rgb(14%,43%,64%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="35" y="95" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(14%,43%,64%); stroke:none;" transform="translate(0,190) scale(1,-1)">Neutre</text>
+			<text x="182.47265625" y="74" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,148) scale(1,-1)">E</text>
+			<text x="292.4609375" y="74" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,148) scale(1,-1)">S</text>
+			<text x="390.0419921875" y="178" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,356) scale(1,-1)">MINI-FOUR</text>
+			<path d="M 35,46 L 445,46 Z" style="stroke: rgb(0%,49%,47%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="136.541015625" y="30" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,60) scale(1,-1)">PE : liaison de protection directe à la masse du four</text>
+			<text x="127.107421875" y="190" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(35%,42%,46%); stroke:none;" transform="translate(0,380) scale(1,-1)">Entrées réseau E → compteur → sorties S vers récepteur</text>
+		</g>
+	</g>
+</svg>

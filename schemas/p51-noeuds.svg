@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="255" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 255" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Deux nœuds : le courant total se partage puis se réunit</title>
+	<desc>Schéma électrique du corrigé CTA, pages 5 à 55.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="255"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-255)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="1" y="1" width="478" height="253" rx="8" ry="8" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 55,190 L 55,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<rect x="38" y="99.5" width="34" height="36.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 55,190 L 55,123.5 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 55,111.5 L 55,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 41,123.5 L 69,123.5 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 47,111.5 L 63,111.5 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="29.2294921875" y="121.5" style="font-family: DejaVu Sans, sans-serif; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,243) scale(1,-1)">+</text>
+			<text x="29.2294921875" y="107.5" style="font-family: DejaVu Sans, sans-serif; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,215) scale(1,-1)">−</text>
+			<text x="80" y="121.5" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,243) scale(1,-1)">G</text>
+			<text x="28.489990234374996" y="22" style="font-family: DejaVu Sans, sans-serif; font-size: 9px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,44) scale(1,-1)">UG = 100 V</text>
+			<path d="M 55,190 L 410,190 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 410,190 L 410,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 410,45 L 55,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<rect x="141.0" y="181.0" width="58.0" height="18.0" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="166.534912109375" y="187" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,374) scale(1,-1)">R</text>
+			<path d="M 290,190 L 290,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<rect x="281.5" y="87.0" width="17.0" height="46.0" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="307" y="115" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,230) scale(1,-1)">R1</text>
+			<path d="M 410,190 L 410,45 Z" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<rect x="401.5" y="87.0" width="17.0" height="46.0" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="427" y="115" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,230) scale(1,-1)">R2</text>
+			<circle cx="290" cy="190" r="2.5" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,23%,28%); fill-rule: evenodd;"/>
+			<circle cx="290" cy="45" r="2.5" style="stroke: rgb(9%,23%,28%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,23%,28%); fill-rule: evenodd;"/>
+			<text x="290.025390625" y="212" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,424) scale(1,-1)">Nœud 1</text>
+			<text x="290.025390625" y="24" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(9%,23%,28%); stroke:none;" transform="translate(0,48) scale(1,-1)">Nœud 2</text>
+			<path d="M 94,214 L 140,214 Z" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="140 214, 134 211.2, 134 216.8" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,45%,4%); fill-rule: evenodd;"/>
+			<text x="100.9296875" y="225.0" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(70%,45%,4%); stroke:none;" transform="translate(0,450) scale(1,-1)">IT = 2 A</text>
+			<path d="M 265,165 L 265,105 Z" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="265 105, 262.2 111, 267.8 111" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,45%,4%); fill-rule: evenodd;"/>
+			<text x="233.630859375" y="135.0" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(70%,45%,4%); stroke:none;" transform="translate(0,270) scale(1,-1)">0,8 A</text>
+			<path d="M 385,165 L 385,105 Z" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="385 105, 382.2 111, 387.8 111" style="stroke: rgb(70%,45%,4%); stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,45%,4%); fill-rule: evenodd;"/>
+			<text x="353.630859375" y="135.0" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(70%,45%,4%); stroke:none;" transform="translate(0,270) scale(1,-1)">1,2 A</text>
+			<text x="174.62109375" y="6" style="font-family: DejaVu Sans, sans-serif; font-size: 8px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,12) scale(1,-1)">IT = IR1 + IR2 = 0,8 + 1,2 = 2 A</text>
+		</g>
+	</g>
+</svg>
