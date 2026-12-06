@@ -1,0 +1,2 @@
+# PDF generation; arithmetic checks use the Python standard library only.
+reportlab==5.1.3
