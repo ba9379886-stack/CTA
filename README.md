@@ -1,5 +1,13 @@
 # CTA — Corrigé illustré, pages 5 à 55
 
+## Nouveau : tracés directement sur le sujet, à partir de la page 29
+
+**[Ouvrir le PDF avec les schémas complétés sur les pages du sujet](CTA_SCHEMAS_COMPLETES_p29-55.pdf)**
+
+Ce fichier reprend les 19 pages du sujet comprises entre les pages imprimées 29 et 55. Les schémas et branchements demandés sont complétés directement dans les espaces de réponse, sur les photographies des appareils et sur les circuits fournis. Les pages ne demandant que des calculs ne reçoivent pas de schéma supplémentaire.
+
+**[Liste des exercices graphiques traités](SCHEMAS_SUR_SUJET.md)**. Les explications et calculs détaillés restent disponibles dans le corrigé ci-dessous.
+
 ## Consulter le corrigé
 
 **[Ouvrir le corrigé PDF](CORRIGE_CTA_p5-55.pdf)** — réponses, calculs détaillés et **48 schémas intégrés aux exercices**.
@@ -38,3 +46,12 @@ python -m venv .venv
 ```
 
 La génération produit le PDF et les fichiers `schemas/*.svg` à partir du texte du corrigé et des dessins définis dans `scripts/cta_diagrams.py`. Elle ne modifie jamais le sujet `CTA.pdf`.
+
+### Régénérer les tracés sur le sujet
+
+```sh
+.venv/bin/python scripts/complete_requested_schematics.py
+.venv/bin/python scripts/verify_requested_schematics.py
+```
+
+Ces contrôles vérifient aussi la continuité des nouveaux raccordements avec les fils déjà présents sur les photographies, la conservation des images du sujet et l’absence de nouveaux schémas dans les questions purement numériques.

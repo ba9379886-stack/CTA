@@ -1,2 +1,5 @@
 # PDF generation; arithmetic checks use the Python standard library only.
 reportlab==5.1.3
+
+# Direct completion of the original scanned exercise pages.
+PyMuPDF==2.2
