@@ -1,6 +1,8 @@
 # Schémas réalisés directement sur le sujet — pages 29 à 55
 
-**[Ouvrir le nouveau PDF](CTA_SCHEMAS_COMPLETES_p29-55.pdf)**
+**[Ouvrir la version avec réponses et schémas](CTA_CORRIGE_SUR_SUJET_p29-55.pdf)**
+
+[Version précédente avec les tracés seuls](CTA_SCHEMAS_COMPLETES_p29-55.pdf).
 
 Cette version est distincte du corrigé rédigé : elle conserve les pages scannées et porte les tracés **dans les espaces de réponse et sur les montages photographiés**. Les numéros ci-dessous sont les numéros imprimés du sujet.
 
@@ -28,6 +30,6 @@ Cette version est distincte du corrigé rédigé : elle conserve les pages scann
 - Les raccordements à l’ohmmètre restent isolés du secteur.
 - Pour l’aérotherme, le dessin du cordon ne repère pas les conducteurs : l’affectation N/L/PE ajoutée est **fonctionnelle**, pas une identification de bornes réelles à reproduire sans contrôle.
 - L’application 7 de la page 51 renvoie à un groupement dont le schéma est absent du fichier. Ses connexions ne sont pas inventées.
-- Ce complément traite les demandes de **dessin et de raccordement**. Les réponses chiffrées et les bilans se trouvent dans [le corrigé détaillé](CORRIGE_CTA_p5-55.pdf).
+- La version **réponses et schémas** ajoute désormais les réponses chiffrées, justifications et bilans directement sur ces mêmes pages. Les développements restent disponibles dans [le corrigé détaillé](CORRIGE_CTA_p5-55.pdf).
 
 Les 19 pages du sujet dans cette plage sont conservées dans leur ordre. Quatorze portent des ajouts graphiques ; les autres ne demandent pas de nouveau tracé. Le fichier d’origine `CTA.pdf` n’est pas modifié.

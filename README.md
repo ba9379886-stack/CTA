@@ -1,5 +1,19 @@
 # CTA — Corrigé illustré, pages 5 à 55
 
+## Version à utiliser : réponses + schémas directement sur le sujet (pages 29–55)
+
+**[Ouvrir le PDF complété : réponses et schémas](CTA_CORRIGE_SUR_SUJET_p29-55.pdf)**
+
+Les 19 pages du sujet comprises entre les **pages imprimées 29 et 55** réunissent maintenant les tracés et les réponses écrites : lois, substitutions numériques, unités, résultats, justifications, cases à cocher et bilans. Les réponses sont inscrites dans les espaces disponibles, sans remplacer les montages par des dessins génériques.
+
+- Les schémas déjà réalisés sont conservés.
+- Les bilans à trous sont réécrits en phrases complètes pour rester lisibles.
+- Les autoévaluations « Je maîtrise… » restent personnelles et ne sont pas cochées.
+- Les informations absentes restent signalées : plaque du convecteur page 31 et connexions du groupement mixte page 51. Aucun résultat correspondant n’est inventé.
+- 62 résultats numériques sont recalculés par les tests ; la conservation des images, des tracés et des zones d’autoévaluation est également contrôlée.
+
+Ce fichier complète la version avec tracés seuls ci-dessous. Le corrigé rédigé des **pages 5 à 55** reste disponible plus bas pour les explications développées et les pages antérieures.
+
 ## Nouveau : tracés directement sur le sujet, à partir de la page 29
 
 **[Ouvrir le PDF avec les schémas complétés sur les pages du sujet](CTA_SCHEMAS_COMPLETES_p29-55.pdf)**
@@ -55,3 +69,13 @@ La génération produit le PDF et les fichiers `schemas/*.svg` à partir du text
 ```
 
 Ces contrôles vérifient aussi la continuité des nouveaux raccordements avec les fils déjà présents sur les photographies, la conservation des images du sujet et l’absence de nouveaux schémas dans les questions purement numériques.
+
+### Régénérer le sujet avec réponses et schémas
+
+```sh
+.venv/bin/python scripts/complete_requested_schematics.py
+.venv/bin/python scripts/complete_requested_answers.py
+.venv/bin/python scripts/verify_requested_answers.py
+```
+
+Le générateur refuse un bloc de réponse qui déborde de sa zone ou nécessite une police trop petite. La vérification contrôle les calculs, le périmètre, les chevauchements entre zones de réponse, les caractères, les tracés précédents et la conservation des autoévaluations non remplies. Une inspection visuelle des pages complète ces contrôles automatiques.
